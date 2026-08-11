@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>12 Petals of Us 💙</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================================
+         BACKGROUND DECORATIONS
+    ========================================== -->
+
+    <div class="background">
+        <span>♡</span>
+        <span>✦</span>
+        <span>♡</span>
+        <span>✧</span>
+        <span>♡</span>
+        <span>✦</span>
+        <span>♡</span>
+        <span>✧</span>
+    </div>
+
+
+    <!-- =========================================
+         OPENING SCREEN
+    ========================================== -->
+
+    <section id="opening-screen" class="opening-screen">
+
+        <div class="opening-content">
+
+            <div class="opening-heart">
+                ♡
+            </div>
+
+            <p class="for-text">
+                For Hilary ♡
+            </p>
+
+            <h1>
+                12 Petals of Us
+            </h1>
+
+            <p class="opening-description">
+                12 months.<br>
+                Countless memories.<br>
+                One story.
+            </p>
+
+            <button id="begin-button">
+                Begin ♡
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         MAIN MEMORY SCREEN
+    ========================================== -->
+
+    <main id="memory-screen" class="memory-screen hidden">
+
+        <!-- CENTER -->
+
+        <div class="center">
+
+            <div class="heart">
+                <span>♥</span>
+            </div>
+
+            <h1>
+                Lino ♡ Hilary
+            </h1>
+
+            <p>
+                12 Months of Us
+            </p>
+
+            <small>
+                August 12, 2026
+            </small>
+
+        </div>
+
+
+        <!-- =====================================
+             12 MEMORY FILES
+        ====================================== -->
+
+        <div class="memory-file file-1" data-month="August">
+            <div class="file-icon">📄</div>
+            <span>August</span>
+        </div>
+
+        <div class="memory-file file-2" data-month="September">
+            <div class="file-icon">📄</div>
+            <span>September</span>
+        </div>
+
+        <div class="memory-file file-3" data-month="October">
+            <div class="file-icon">📄</div>
+            <span>October</span>
+        </div>
+
+        <div class="memory-file file-4" data-month="November">
+            <div class="file-icon">📄</div>
+            <span>November</span>
+        </div>
+
+        <div class="memory-file file-5" data-month="December">
+            <div class="file-icon">📄</div>
+            <span>December</span>
+        </div>
+
+        <div class="memory-file file-6" data-month="January">
+            <div class="file-icon">📄</div>
+            <span>January</span>
+        </div>
+
+        <div class="memory-file file-7" data-month="February">
+            <div class="file-icon">📄</div>
+            <span>February</span>
+        </div>
+
+        <div class="memory-file file-8" data-month="March">
+            <div class="file-icon">📄</div>
+            <span>March</span>
+        </div>
+
+        <div class="memory-file file-9" data-month="April">
+            <div class="file-icon">📄</div>
+            <span>April</span>
+        </div>
+
+        <div class="memory-file file-10" data-month="May">
+            <div class="file-icon">📄</div>
+            <span>May</span>
+        </div>
+
+        <div class="memory-file file-11" data-month="June">
+            <div class="file-icon">📄</div>
+            <span>June</span>
+        </div>
+
+        <div class="memory-file file-12" data-month="July">
+            <div class="file-icon">📄</div>
+            <span>July</span>
+        </div>
+
+
+        <!-- =====================================
+             PROGRESS
+        ====================================== -->
+
+        <div class="progress-container">
+
+            <div class="progress-top">
+                <span>Our journey</span>
+
+                <span id="progress-count">
+                    0 / 12
+                </span>
+            </div>
+
+            <div class="progress-bar">
+                <div
+                    id="progress-fill"
+                    class="progress-fill">
+                </div>
+            </div>
+
+            <p id="progress-message">
+                Our story is just beginning... 🌱
+            </p>
+
+        </div>
+
+    </main>
+
+
+    <!-- =========================================
+         MEMORY WINDOW
+    ========================================== -->
+
+    <div
+        id="memory-overlay"
+        class="memory-overlay hidden">
+
+        <div class="memory-card">
+
+            <button
+                id="close-memory"
+                class="close-button">
+                ×
+            </button>
+
+            <div class="document-icon">
+                📄
+            </div>
+
+            <p
+                id="memory-month"
+                class="memory-month">
+                August
+            </p>
+
+            <h2 id="memory-title">
+                We Are Experimenting
+            </h2>
+
+            <div
+                id="memory-text"
+                class="memory-text">
+            </div>
+
+            <button
+                id="close-memory-button"
+                class="close-memory-button">
+
+                Close Memory ♡
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
